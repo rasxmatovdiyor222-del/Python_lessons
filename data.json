@@ -1,0 +1,9 @@
+{
+    "ism": "Python",
+    "age": 32,
+    "skills": [
+        "Python",
+        "Django",
+        "SQL"
+    ]
+}
